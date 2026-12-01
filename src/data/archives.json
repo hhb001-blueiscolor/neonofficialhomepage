@@ -1,6 +1,16 @@
 {
   "archives": [
     {
+      "id": -16,
+      "year": "2026",
+      "title": "NeoN",
+      "date": "2026.12.01(Tue)",
+      "sortDate": "2026-12-01",
+      "venue": "下北沢CREAM",
+      "images": ["neon-20261201.jpeg", "archive-20261201-photo.jpeg"],
+      "pinned": false
+    },
+    {
       "id": -15,
       "year": "2026",
       "title": "NeoN",
