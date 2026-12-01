@@ -279,7 +279,7 @@
       "sortDate": "2025-04-05",
       "venue": "幕張メッセ 9.10.11",
       "images": ["neon_anthem.jpeg"],
-      "pinned": true
+      "pinned": false
     },
     {
       "id": 12,
